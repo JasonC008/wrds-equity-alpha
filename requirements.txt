@@ -1,0 +1,12 @@
+numpy
+pandas>=2.2,<2.3
+scipy
+scikit-learn
+statsmodels
+lightgbm
+torch
+wrds
+yfinance
+pyarrow
+matplotlib
+pytest

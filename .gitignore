@@ -1,0 +1,27 @@
+# WRDS raw/cached data (NEVER commit — restricted by WRDS licensing)
+data_cache/
+*.parquet
+*.npz
+*.csv
+*.h5
+
+# Local schema probe & scratch logs
+wrds_schema_report.txt
+check_wrds_schema.py
+
+# Python / pytest / envs
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets / credentials
+.env
+.pgpass
+pgpass.conf
+
+# OS artifacts
+.DS_Store
+Thumbs.db
